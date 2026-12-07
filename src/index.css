@@ -155,3 +155,4 @@ button.btn-primario { background: var(--color-acento); color: white; }
 .exito { color: #1b7a3d; font-weight: 600; }
 
 @media (max-width: 800px) { .chat-layout { grid-template-columns: 1fr; } }
+

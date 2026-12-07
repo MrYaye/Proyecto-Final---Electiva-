@@ -11,7 +11,7 @@ const links = [
 export default function Navbar() {
   return (
     <header className="header">
-      <span className="logo">Tu Nombre</span>
+      <span className="logo">PasoFirme</span>
       <nav className="navbar">
         {links.map((l) => (
           <NavLink key={l.to} to={l.to} end={l.to === '/'}>
